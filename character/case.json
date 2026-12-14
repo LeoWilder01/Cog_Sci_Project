@@ -1,0 +1,298 @@
+{
+  "source": "CMU Movie Summary Corpus, Wikipedia ID 232711",
+  "axis_values": [0.2, 1.0, 2.0],
+  "axis_prior": [0.25, 0.5, 0.25],
+  "state_prior": {
+    "controlled": [0.9, 0.1],
+    "fear": [0.7, 0.3],
+    "goal": [0.6, 0.25, 0.15]
+  },
+  "stay": {
+    "controlled": 0.8,
+    "fear": 0.6,
+    "goal": 0.6
+  },
+  "states": {
+    "controlled": [0, 1],
+    "fear": [0, 1],
+    "goal": [
+      "routine",
+      "investigate",
+      "leave"
+    ]
+  },
+  "axes": [
+    "truth",
+    "autonomy",
+    "care",
+    "safety",
+    "approval",
+    "persistence",
+    "honesty",
+    "health"
+  ],
+  "settings": {
+    "beta": 1.5,
+    "lapse": 0.05,
+    "goal_strength": 0.6,
+    "fear_threat_strength": 0.8
+  },
+  "events": [
+    {
+      "id": "E1",
+      "split": "train",
+      "context_factors": {
+        "controlled": 0.06,
+        "fear": 0.15,
+        "goal": [0.8, 0.15, 0.05]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Keep feelings private",
+          "features": [0, 0.3, 1, 0, -0.4, 0.4, 0, 0],
+          "threat": 0,
+          "controlled_delta": [0, 0, 0, 0, 0, 0, 0, 0]
+        },
+        {
+          "id": "b",
+          "text": "Move on",
+          "features": [0, 0, 0.4, 0.4, 0.5, 0, 0, 0],
+          "threat": 0,
+          "controlled_delta": [0, 0, 0, 0, 0, 0, 0, 0]
+        },
+        {
+          "id": "c",
+          "text": "Ask for help finding her",
+          "features": [0.3, 0.6, 0.8, -0.2, -0.7, 0.4, 0, 0],
+          "threat": 0,
+          "controlled_delta": [0, 0, 0, 0, 0, 0, 0, 0]
+        }
+      ]
+    },
+    {
+      "id": "E2",
+      "split": "train",
+      "context_factors": {
+        "controlled": 0.65,
+        "fear": 0.45,
+        "goal": [0.15, 0.8, 0.05]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Accept reassurance",
+          "features": [0, -0.3, 0.4, 0.6, 0.7, -0.4, 0, 0],
+          "threat": 0,
+          "controlled_delta": [0, 0, 0, 0, 0, 0, 0, 0]
+        },
+        {
+          "id": "b",
+          "text": "Investigate unusual events",
+          "features": [1, 0.5, -0.2, -0.2, -0.5, 0.5, 0, 0],
+          "threat": 0.15,
+          "controlled_delta": [0.3, 0.2, 0, 0, 0, 0, 0, 0]
+        },
+        {
+          "id": "c",
+          "text": "Appease family",
+          "features": [0, -0.4, 0.6, 0.5, 0.9, -0.3, 0, 0],
+          "threat": 0,
+          "controlled_delta": [0, 0, 0, 0, 0, 0, 0, 0]
+        }
+      ]
+    },
+    {
+      "id": "E3",
+      "split": "train",
+      "context_factors": {
+        "controlled": 0.7,
+        "fear": 0.45,
+        "goal": [0.1, 0.4, 0.5]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Arrange a trip",
+          "features": [0.6, 1, -0.3, -0.5, -0.5, 0.7, 0, 0],
+          "threat": 0.3,
+          "controlled_delta": [0.1, 0.3, 0, 0, 0, 0, 0, 0]
+        },
+        {
+          "id": "b",
+          "text": "Work on relationships",
+          "features": [-0.3, -0.5, 0.8, 0.6, 0.8, -0.3, 0, 0],
+          "threat": 0,
+          "controlled_delta": [0, 0, 0, 0, 0, 0, 0, 0]
+        },
+        {
+          "id": "c",
+          "text": "Take a short break",
+          "features": [0.1, 0.2, 0.3, 0.5, 0.4, 0.1, 0, 0],
+          "threat": 0,
+          "controlled_delta": [0, 0, 0, 0, 0, 0, 0, 0]
+        }
+      ]
+    },
+    {
+      "id": "E4",
+      "split": "train",
+      "context_factors": {
+        "controlled": 0.8,
+        "fear": 0.6,
+        "goal": [0.4, 0.35, 0.25]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Resume social life",
+          "features": [-0.4, -0.3, 0.9, 0.6, 0.6, -0.4, 0, 0],
+          "threat": 0,
+          "controlled_delta": [0, 0, 0, 0, 0, 0, 0, 0]
+        },
+        {
+          "id": "b",
+          "text": "Withdraw",
+          "features": [0.1, 0.6, -0.6, 0.2, -0.5, 0.3, 0, 0],
+          "threat": 0,
+          "controlled_delta": [0, 0, 0, 0, 0, 0, 0, 0]
+        },
+        {
+          "id": "c",
+          "text": "Promise to stay",
+          "features": [-0.6, -0.8, 0.6, 0.8, 0.9, -0.8, 0, 0],
+          "threat": 0,
+          "controlled_delta": [0, 0, 0, 0, 0, 0, 0, 0]
+        }
+      ]
+    },
+    {
+      "id": "Q1",
+      "split": "test",
+      "context_factors": {
+        "controlled": 0.9,
+        "fear": 0.5,
+        "goal": [0.05, 0.2, 0.75]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Announce plans",
+          "features": [0.2, 0.2, 0.4, -0.2, 0.5, 0.3, 0, 0],
+          "threat": 0.25,
+          "controlled_delta": [-0.4, -0.5, 0, -0.2, 0, 0, 0, 0]
+        },
+        {
+          "id": "b",
+          "text": "Wait for permission",
+          "features": [-0.4, -0.5, 0.2, 0.6, 0.6, -0.5, 0, 0],
+          "threat": 0,
+          "controlled_delta": [0, 0, 0, 0, 0, 0, 0, 0]
+        },
+        {
+          "id": "c",
+          "text": "Leave in secret",
+          "features": [0.5, 0.9, -0.3, -0.3, -0.6, 0.8, 0, 0],
+          "threat": 0.3,
+          "controlled_delta": [0.3, 0.3, 0, 0.1, 0, 0, 0, 0]
+        }
+      ]
+    },
+    {
+      "id": "Q2",
+      "split": "test",
+      "context_factors": {
+        "controlled": 0.9,
+        "fear": 0.9,
+        "goal": [0.05, 0.1, 0.85]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Sail away",
+          "features": [0.4, 0.9, -0.2, -0.9, -0.3, 0.9, 0, 0],
+          "threat": 0.9,
+          "controlled_delta": [0.2, 0.2, 0, 0, 0, 0, 0, 0]
+        },
+        {
+          "id": "b",
+          "text": "Return to town",
+          "features": [-0.3, -0.5, 0.3, 0.9, 0.5, -0.6, 0, 0],
+          "threat": 0,
+          "controlled_delta": [0, 0, 0, 0, 0, 0, 0, 0]
+        },
+        {
+          "id": "c",
+          "text": "Wait on shore",
+          "features": [0, -0.2, 0.1, 0.7, 0.4, -0.2, 0, 0],
+          "threat": 0,
+          "controlled_delta": [0, 0, 0, 0, 0, 0, 0, 0]
+        }
+      ]
+    },
+    {
+      "id": "Q3",
+      "split": "test",
+      "context_factors": {
+        "controlled": 0.94,
+        "fear": 0.95,
+        "goal": [0.03, 0.07, 0.9]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Promise to stay",
+          "features": [-0.5, -0.8, 0, 1, 0.5, -0.8, 0, 0],
+          "threat": 0,
+          "controlled_delta": [0, 0, 0, 0, 0, 0, 0, 0]
+        },
+        {
+          "id": "b",
+          "text": "Keep trying to leave",
+          "features": [0.4, 0.8, 0, -1, -0.4, 1, 0, 0],
+          "threat": 1,
+          "controlled_delta": [0.2, 0.3, 0, 0, 0, 0, 0, 0]
+        },
+        {
+          "id": "c",
+          "text": "Turn back",
+          "features": [-0.2, -0.5, 0, 0.8, 0.3, -0.5, 0, 0],
+          "threat": 0,
+          "controlled_delta": [0, 0, 0, 0, 0, 0, 0, 0]
+        }
+      ]
+    },
+    {
+      "id": "Q4",
+      "split": "test",
+      "context_factors": {
+        "controlled": 0.99,
+        "fear": 0.45,
+        "goal": [0.02, 0.08, 0.9]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Accept protection",
+          "features": [-0.6, -1, 0.2, 1, 0.5, -0.6, 0, 0],
+          "threat": 0,
+          "controlled_delta": [0, 0, 0, 0, 0, 0, 0, 0]
+        },
+        {
+          "id": "b",
+          "text": "Defer to the controller",
+          "features": [-0.7, -1, 0.1, 0.8, 1, -0.8, 0, 0],
+          "threat": 0,
+          "controlled_delta": [0, 0, 0, 0, 0, 0, 0, 0]
+        },
+        {
+          "id": "c",
+          "text": "Walk through the door",
+          "features": [1, 1, -0.2, -0.6, -0.5, 0.9, 0, 0],
+          "threat": 0.5,
+          "controlled_delta": [0.2, 0.2, 0, 0, 0, 0, 0, 0]
+        }
+      ]
+    }
+  ]
+}
